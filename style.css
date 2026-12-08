@@ -131,3 +131,11 @@ nav ul {
     max-width: 350px;
     box-sizing: border-box;
 }
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
